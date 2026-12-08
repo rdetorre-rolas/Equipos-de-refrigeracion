@@ -935,7 +935,7 @@ footer {
     </div>
     <div class="form-divider">— o déjanos tus datos —</div>
     <div class="form-success" id="form-success">&#10003; Mensaje enviado. Te contactamos pronto.</div>
-    <form id="contact-form" class="contact-form" action="https://formsubmit.co/micongemx@gmail.com" method="POST">
+    <form id="contact-form" class="contact-form" action="https://formsubmit.co/8a2a5933471543dd45dbfbdddcc1e428" method="POST">
       <input type="hidden" name="_subject" value="Nuevo lead — MI CONGE Split-Pak RSG MSLD075EC">
       <input type="hidden" name="_cc" value="amcarrales@gmail.com">
       <input type="hidden" name="_captcha" value="false">
@@ -955,7 +955,7 @@ footer {
     document.getElementById("contact-form").addEventListener("submit",function(e){
       e.preventDefault();
       var form=this,data=new FormData(form);
-      fetch("https://formsubmit.co/ajax/micongemx@gmail.com",{method:"POST",body:data,headers:{"Accept":"application/json"}})
+      fetch("https://formsubmit.co/ajax/8a2a5933471543dd45dbfbdddcc1e428",{method:"POST",body:data,headers:{"Accept":"application/json"}})
         .then(function(r){return r.json();})
         .then(function(res){if(res.success){form.style.display="none";document.getElementById("form-success").style.display="block";gtag('event','conversion',{'send_to':'AW-18455475213/uj5SCIyC_vkcEI3ooOBE','value':1.0,'currency':'MXN'});}})
         .catch(function(){form.submit();});
